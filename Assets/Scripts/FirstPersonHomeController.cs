@@ -51,7 +51,7 @@ public class FirstPersonHomeController : MonoBehaviour
             SetMenuOpen(!menuOpen);
         }
 
-        if (Input.GetKeyDown(KeyCode.F11))
+        if (Input.GetKeyDown(KeyCode.P))
         {
             Screen.fullScreen = !Screen.fullScreen;
         }
@@ -140,7 +140,7 @@ public class FirstPersonHomeController : MonoBehaviour
     {
         if (showHelp && !menuOpen)
         {
-            GUI.Box(new Rect(12, 12, 370, 86), "WASD move | Mouse look | F open door\nEsc menu/unlock mouse | F11 fullscreen | Q quit");
+            GUI.Box(new Rect(12, 12, 370, 86), "WASD move | Mouse look | F open door\nEsc menu/unlock mouse | P fullscreen | Q quit");
         }
 
         if (!menuOpen)
@@ -157,7 +157,7 @@ public class FirstPersonHomeController : MonoBehaviour
         GUILayout.Label("WASD: move");
         GUILayout.Label("Mouse: look around");
         GUILayout.Label("F: open / close door");
-        GUILayout.Label("F11: toggle fullscreen");
+        GUILayout.Label("P: toggle fullscreen");
         GUILayout.Label("Q: quit application");
         GUILayout.Space(12);
 

@@ -35,7 +35,7 @@
 2. 点顶部菜单 `Tools > Huang Home > Rebuild Clean 3D Scene` 重新生成 `Assets/Scenes/HuangHome3D.unity`。
 3. 打开 `Assets/Scenes/HuangHome3D.unity`，按 Play 运行。
 4. `WASD` 行走，鼠标控制视角，靠近门按 `F` 开关门。
-5. `Esc` 打开菜单/释放鼠标，`F11` 切换全屏，`Q` 退出应用。
+5. `Esc` 打开菜单/释放鼠标，`P` 切换全屏，`Q` 退出应用。
 
 如果场景没有自动更新，原因通常是 Unity 项目已经被当前编辑器实例锁住，外部命令行不能同时打开项目；在 Unity 里点一次上面的菜单即可。
 

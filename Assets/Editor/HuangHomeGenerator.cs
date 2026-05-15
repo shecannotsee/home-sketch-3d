@@ -202,6 +202,7 @@ public static class HuangHomeGenerator
             new OpeningDef("East entry window", 9.42f, 2.70f, 1.15f, 90f, false),
             new OpeningDef("East living window", 9.42f, 6.00f, 1.65f, 90f, false),
             new OpeningDef("Bedroom A south window", 1.50f, 7.86f, 1.20f, 0f, false),
+            new OpeningDef("Bedroom B balcony window", 4.70f, 8.39f, 1.05f, 0f, false),
             new OpeningDef("South balcony window", 7.70f, 9.50f, 1.55f, 0f, false),
         };
 
@@ -303,9 +304,9 @@ public static class HuangHomeGenerator
         AddDiningChair("Dining chair east", P(8.08f, 0f, 4.15f), -90f, fabric, darkWood, furniture.transform);
         AddDiningChair("Dining chair south", P(7.45f, 0f, 4.78f), 180f, fabric, darkWood, furniture.transform);
 
-        // Bedrooms: real compact furniture dimensions. Small rooms use 1.2m or 1.35m beds.
-        AddBed("Kitchen room 1.2m bed placeholder", P(7.05f, 0f, 1.25f), 1.20f, 2.00f, 90f, darkWood, fabric, furniture.transform);
-        AddBox("Kitchen north cabinet", P(6.35f, 1.15f, 0.58f), new Vector3(1.60f, 2.30f, 0.45f), 0f, warmWood, furniture.transform);
+        // Kitchen: cabinet, refrigerator and counter only. No bed or bedroom furniture in this room.
+        AddBox("Kitchen refrigerator", P(6.18f, 0.95f, 0.78f), new Vector3(0.65f, 1.90f, 0.62f), 0f, warmWood, furniture.transform);
+        AddBox("Kitchen tall storage cabinet", P(7.20f, 1.10f, 0.62f), new Vector3(0.75f, 2.20f, 0.46f), 0f, warmWood, furniture.transform);
 
         AddBed("Bedroom B 1.35m bed", P(4.75f, 0f, 6.90f), 1.35f, 2.00f, 0f, darkWood, fabric, furniture.transform);
         AddBox("Bedroom B 600mm wardrobe", P(5.70f, 1.15f, 7.25f), new Vector3(0.55f, 2.30f, 1.10f), 0f, warmWood, furniture.transform);
@@ -323,7 +324,7 @@ public static class HuangHomeGenerator
         AddBox("Bathroom vanity 700mm", P(5.10f, 0.43f, 2.40f), new Vector3(0.70f, 0.86f, 0.48f), 0f, stone, furniture.transform);
         AddBox("Bathroom shower glass", P(5.70f, 1.00f, 3.30f), new Vector3(0.05f, 1.70f, 0.80f), 0f, stone, furniture.transform);
 
-        AddBox("Entry 350mm shoe cabinet", P(8.85f, 0.55f, 2.10f), new Vector3(0.35f, 1.10f, 0.90f), 0f, darkWood, furniture.transform);
+        AddBox("Entry wall-mounted shoe cabinet", P(9.22f, 0.55f, 2.28f), new Vector3(0.28f, 1.10f, 0.90f), 0f, darkWood, furniture.transform);
         AddBox("Balcony plant stand", P(7.80f, 0.50f, 8.85f), new Vector3(0.34f, 1.00f, 0.34f), 0f, plant, furniture.transform);
     }
 
